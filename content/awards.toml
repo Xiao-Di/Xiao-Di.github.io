@@ -3,6 +3,27 @@ title = "Awards"
 description = "Honors and awards I have received."
 
 [[items]]
+title = "Second Prize, 5th Central SOE Yixing Innovation & Creativity Competition"
+subtitle = "General Office of the State-owned Assets Supervision and Administration Commission of the State Council"
+date = "2026.11"
+content = "**Space-Based Intelligent Computing Technology for Satellite Internet** — With the accelerated implementation of cutting-edge concepts such as space data centers and space-based computing, the deep integration of satellite internet and space-based intelligent computing has become a core industry trend. Focused on breakthroughs in key space-based intelligent computing technologies, this project develops integrated intelligent computing hardware boards for satellite internet, lightweight space-borne Linux operating systems, space-based edge cloud software, on-orbit AI support platforms and AI models for typical scenarios. It establishes a full-stack space-based intelligent computing technical architecture covering “hardware – operating system – software – model”. Validated via the technical roadmap, the project empowers autonomous intelligent upgrading of satellite platforms and networks and substantially enhances core on-board intelligent computing capability. Meanwhile, it supports integrated service innovation over satellite internet and delivers efficient space-based computing power for diverse on-orbit scenarios. Aligned with the strategic deployment of satellite internet and development requirements of integrated space-based computing resources, this project facilitates the paradigm shift of the industry from “connectivity-enabled empowerment” to “intelligent services” and opens new tracks for space-based intelligent computing applications."
+tags = ["National Level"]
+
+[[items]]
+title = "Finalist Award, AI Application Practice and Innovation Competition (Team Lead)"
+subtitle = "China Satellite Network Group Co., Ltd."
+date = "2026.11"
+content = "**Research on Task Collaborative Processing and Continuous Model Evolution Technology of LEO Satellite Internet for Space-Based Intelligent Services**"
+tags = ["Group Level"]
+
+[[items]]
+title = "Finalist Award, AI Application Practice and Innovation Competition"
+subtitle = "China Satellite Network Group Co., Ltd."
+date = "2026.11"
+content = "**Key Technologies for Intelligent Management and Control of LEO Satellite Networks**"
+tags = ["Group Level"]
+
+[[items]]
 title = "Second Prize, 2026 Xiong'an Aerospace Information Innovation Technology Competition"
 subtitle = "Organizing Committee of the Xiong'an Future City Scenario Expo (organized by the Hebei Provincial Development and Reform Commission)"
 date = "2026.07"
